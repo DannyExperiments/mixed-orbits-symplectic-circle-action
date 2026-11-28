@@ -11,3 +11,7 @@
 | Six-dimensional mixed example. | Open in this work | No six-dimensional example follows from the construction. |
 
 [Mathematical review](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Original proof](proof/PROBLEM_AND_PROOF.md)
+
+### Scoped Lean result
+
+For the cyclic sheet model, k repetitions of a one-sheet advance return to the initial sheet precisely when m divides k. If a null power must lift closed and the full mth power is null, m is the least positive null power. The symplectic construction, its covering interpretation, and the required topological hypotheses are proved in the paper. [Declaration and replay](formalization/README.md)

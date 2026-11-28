@@ -1,5 +1,6 @@
 # A locally free symplectic circle action with contractible and noncontractible orbits
 
+[![Lean · cyclic lift criterion](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/verify.yml) · [![Replay verification](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/replay.yml) · [![PDF build](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/mixed-orbits-symplectic-circle-action/actions/workflows/pdf.yml)
 [![DOI](visualization/version-doi.svg)](https://doi.org/10.5281/zenodo.24601938)
 
@@ -22,3 +23,7 @@ Over a nonpolar point, one circuit of the quotient orbit lifts to the whole upst
 Pelayo's earlier finite diagonal quotient of a torus and a sphere already exhibits the two stabilizer types. Kotschick's input changes the topology of the lifted orbit, giving mixed contractibility and the prescribed finite order. [Prior art](audits/public_safe_reports/LITERATURE_AUDIT.md) · [Proof and dependencies](CLAIMS_EVIDENCE_MATRIX.md)
 
 [Exact finite checks](REPRODUCIBILITY.md) · [Scope](CLAIM_SCOPE_AND_LIMITATIONS.md) · [AI disclosure](AI_DISCLOSURE.md) · [Citation](CITATION.cff)
+
+## Lean verification
+
+For the cyclic sheet model, k repetitions of a one-sheet advance return to the initial sheet precisely when m divides k. If a null power must lift closed and the full mth power is null, m is the least positive null power. The symplectic construction, its covering interpretation, and the required topological hypotheses are proved in the paper. [Lean source and replay](formalization/README.md)
